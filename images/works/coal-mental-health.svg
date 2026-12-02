@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="900" viewBox="0 0 1900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Coal plant exposure and mental health</title>
+  <desc id="desc">A coal-fired power station emits smoke into a hazy sky beside a human head and brain, connected to potential mental-health and cognitive outcomes.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c6865"/>
+      <stop offset=".48" stop-color="#e6a17c"/>
+      <stop offset="1" stop-color="#f0c49e"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f6259"/>
+      <stop offset="1" stop-color="#222c2a"/>
+    </linearGradient>
+    <linearGradient id="headFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d4548" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#252b31" stop-opacity=".9"/>
+    </linearGradient>
+    <radialGradient id="brainGlow">
+      <stop offset="0" stop-color="#f28a72" stop-opacity=".95"/>
+      <stop offset=".65" stop-color="#c65b56" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#8c4148" stop-opacity=".18"/>
+    </radialGradient>
+    <linearGradient id="smoke" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#252a2d" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#454548" stop-opacity=".62"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <!-- Atmosphere -->
+  <rect width="1900" height="900" fill="url(#sky)"/>
+  <circle cx="630" cy="440" r="260" fill="#ffd1a5" opacity=".22" filter="url(#soft)"/>
+  <path d="M0 650 C170 625 260 648 420 626 C600 600 760 647 930 628 C1120 605 1330 640 1900 606 L1900 900 L0 900Z" fill="url(#ground)"/>
+
+  <!-- Distant hazy skyline -->
+  <g fill="#414746" opacity=".42">
+    <path d="M0 700h120v-45h26v45h35v-70h45v70h35v-34h72v34h70v-57h34v57h66v-30h58v30h76v-62h36v62h94v-36h50v36h94v-52h42v52h92v-40h52v40h94v-60h48v60h66v-33h35v33h74v-48h46v48h85v200H0Z"/>
+  </g>
+
+  <!-- Smoke clouds -->
+  <g fill="url(#smoke)">
+    <path d="M95 340 C45 310 62 240 126 222 C115 174 166 136 218 154 C242 85 331 72 376 125 C423 109 474 150 460 196 C525 215 530 283 475 311 C420 342 355 315 311 346 C245 382 157 386 95 340Z" opacity=".9"/>
+    <path d="M210 410 C168 381 190 333 237 321 C245 274 300 260 335 291 C379 254 438 286 433 331 C479 353 465 407 423 420 C359 448 275 442 210 410Z" opacity=".66"/>
+    <path d="M395 286 C375 253 400 214 442 216 C454 166 519 151 548 190 C593 175 632 211 617 251 C665 272 650 317 610 332 C551 355 451 340 395 286Z" opacity=".47"/>
+    <path d="M510 410 C488 382 512 349 547 350 C565 313 610 310 633 342 C671 325 707 359 695 393 C726 416 706 452 669 461 C609 479 544 457 510 410Z" opacity=".36"/>
+  </g>
+
+  <!-- Coal-fired power plant -->
+  <g stroke="#20292a" stroke-linejoin="round">
+    <path d="M0 692 L70 665 L130 690 L190 655 L250 679 L320 650 L400 681 L470 665 L540 699 L610 678 L690 700 L760 680 L830 700 L830 820 L0 820Z" fill="#343d3c"/>
+    <path d="M10 700h800v115H10Z" fill="#2d3636"/>
+    <!-- Main industrial halls -->
+    <path d="M32 610h210v92H32Z" fill="#394343" stroke-width="5"/>
+    <path d="M54 574h164v36H54Z" fill="#4b5552" stroke-width="5"/>
+    <path d="M275 625h180v77H275Z" fill="#38413f" stroke-width="5"/>
+    <path d="M292 585h146v40H292Z" fill="#4a5350" stroke-width="5"/>
+    <path d="M474 640h188v62H474Z" fill="#303a39" stroke-width="5"/>
+    <path d="M490 608h150v32H490Z" fill="#48524f" stroke-width="5"/>
+    <!-- Building details -->
+    <g stroke="#84908a" stroke-width="4" opacity=".58" fill="none">
+      <path d="M45 610v92m28-92v92m28-92v92m28-92v92m28-92v92m28-92v92m28-92v92"/>
+      <path d="M280 625v77m35-77v77m35-77v77m35-77v77m35-77v77"/>
+      <path d="M480 640v62m38-62v62m38-62v62m38-62v62m38-62v62"/>
+      <path d="M32 642h210m33 17h180m19 10h188"/>
+    </g>
+    <!-- Chimneys -->
+    <path d="M116 310h47l18 360h-82Z" fill="#414b4b" stroke-width="6"/>
+    <path d="M111 365h59l3 35h-64Z" fill="#a85f4e" stroke="none"/>
+    <path d="M103 498h71l2 34h-72Z" fill="#a85f4e" stroke="none"/>
+    <path d="M268 355h43l22 315h-84Z" fill="#46504f" stroke-width="6"/>
+    <path d="M258 410h61l3 32h-62Z" fill="#a85f4e" stroke="none"/>
+    <path d="M247 530h74l2 33h-74Z" fill="#a85f4e" stroke="none"/>
+    <!-- Cooling towers -->
+    <path d="M510 695 C515 620 490 570 507 530 C520 500 588 500 604 530 C623 568 602 622 620 695Z" fill="#7c817a" stroke-width="5"/>
+    <path d="M636 695 C642 615 614 563 633 522 C648 490 718 490 735 522 C753 562 730 619 748 695Z" fill="#85877e" stroke-width="5"/>
+    <path d="M510 546q51 17 94 0M634 538q51 18 99 0" fill="none" stroke="#aeb0a5" stroke-width="5"/>
+  </g>
+
+  <!-- Foreground silhouettes -->
+  <g fill="#1e2928" opacity=".95">
+    <path d="M0 770q65-55 120 0q45-62 103-3q56-47 104 4q68-61 126 2q66-64 130-5q61-47 113 10v122H0Z"/>
+    <path d="M700 790q52-72 102-5q57-90 111-2q60-55 114 5q66-70 128-2q66-62 132 4q72-56 153 6v104H700Z"/>
+  </g>
+  <g stroke="#1e2928" stroke-width="12" fill="none" opacity=".9">
+    <path d="M870 816q-6-84 8-144m-4 67-35-39m37 15 36-44"/>
+    <path d="M1275 820q4-80 0-142m0 72-30-36m30 16 34-42"/>
+  </g>
+
+  <!-- Human head silhouette -->
+  <path d="M1118 760 C1078 711 1034 664 1007 611 C988 575 974 545 962 516 C948 482 936 447 940 413 C943 380 964 353 991 333 C1008 267 1068 214 1142 185 C1224 153 1339 171 1400 233 C1450 285 1468 355 1450 418 C1437 465 1408 490 1406 529 C1404 566 1429 594 1452 618 C1468 635 1460 656 1434 665 L1370 686 C1353 691 1349 708 1360 728 L1380 760Z" fill="url(#headFill)" opacity=".94"/>
+  <path d="M1118 760 C1078 711 1034 664 1007 611 C988 575 974 545 962 516 C948 482 936 447 940 413 C943 380 964 353 991 333" fill="none" stroke="#b9a39a" stroke-opacity=".28" stroke-width="5"/>
+
+  <!-- Brain glow and brain anatomy -->
+  <ellipse cx="1204" cy="364" rx="230" ry="205" fill="url(#brainGlow)" opacity=".92"/>
+  <path d="M1038 382 C1017 350 1029 315 1059 300 C1053 265 1085 237 1118 245 C1134 211 1177 204 1202 229 C1232 205 1270 218 1280 250 C1319 242 1349 272 1337 308 C1372 326 1374 366 1344 388 C1351 424 1319 451 1286 439 C1267 472 1227 476 1204 450 C1173 473 1132 460 1126 428 C1088 436 1058 416 1067 385Z" fill="#a5a2a0" fill-opacity=".48" stroke="#d1b5aa" stroke-opacity=".55" stroke-width="5"/>
+  <g fill="none" stroke="#e0c6bb" stroke-width="5" stroke-linecap="round" stroke-opacity=".68">
+    <path d="M1090 302q33-34 58 0q25 24 1 49q-30 26 2 48"/>
+    <path d="M1160 247q-18 34 10 53q26 18 5 44q-17 24 12 43"/>
+    <path d="M1232 242q-20 28 4 48q27 24 2 49q-22 28 7 48"/>
+    <path d="M1303 287q-31 13-22 42q9 27-19 45q-23 16-10 43"/>
+    <path d="M1084 366q35-20 56 8q18 22-4 42"/>
+    <path d="M1173 383q28-21 51 0q25 25 2 48"/>
+    <path d="M1260 362q28-23 52-2"/>
+  </g>
+  <path d="M1184 450q23 40 17 81" fill="none" stroke="#c7b1a8" stroke-width="8" stroke-opacity=".55" stroke-linecap="round"/>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#783e31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1365 257 C1410 222 1410 167 1452 143"/>
+    <path d="M1393 367 C1430 367 1430 330 1454 330"/>
+    <path d="M1370 475 C1410 505 1408 548 1452 548"/>
+  </g>
+  <g fill="#f2b18f" stroke="#793f32" stroke-width="2">
+    <circle cx="1365" cy="257" r="7"/><circle cx="1393" cy="367" r="7"/><circle cx="1370" cy="475" r="7"/>
+  </g>
+
+  <!-- Outcome icons and labels -->
+  <g stroke="#743b2c" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- depression: head + lowered brain -->
+    <path d="M1462 95c-28 8-43 30-43 57v27c0 12-7 21-18 26l-16 9 21 8 4 28h48"/>
+    <path d="M1438 133q13-20 29-4q15-16 29 0q17 17-3 31q-14 13-29-1q-19 16-31-2q-8-12 5-24Z"/>
+    <path d="M1454 130q-10 10 2 19m22-20q12 9 1 20m-17-1q-4 9 6 14"/>
+    <!-- cognition: thought cloud -->
+    <path d="M1450 300c-22-20-9-49 16-49q9-33 42-22q24-28 48-4q32-5 34 27q27 17 10 42q-7 23-34 21q-16 27-44 12q-30 21-50-4q-25 1-22-23Z"/>
+    <path d="M1501 291q-12-15 2-25q15-10 26 4q9 12-2 24m-11 19v3"/>
+    <!-- distress: tangled mind -->
+    <path d="M1462 512c-28 8-43 30-43 57v27c0 12-7 21-18 26l-16 9 21 8 4 28h48"/>
+    <path d="M1435 552q-15-20 4-30q16-9 27 5q19-14 28 5q15 18-6 29q10 18-8 27q-18 9-28-8q-20 11-27-7q-7-13 10-21Z"/>
+    <path d="M1439 556l42 25m-35-33 31 10m-16-29-4 58m-21-19 47-31"/>
+  </g>
+  <g fill="#352d2a" font-family="Arial, Helvetica, sans-serif">
+    <text x="1530" y="125" font-size="35" font-weight="700">Higher</text>
+    <text x="1530" y="166" font-size="35" font-weight="700">Depression</text>
+    <text x="1530" y="310" font-size="34" font-weight="700">Lower</text>
+    <text x="1530" y="350" font-size="34" font-weight="700">Cognitive</text>
+    <text x="1530" y="390" font-size="34" font-weight="700">Function</text>
+    <text x="1530" y="535" font-size="32" font-weight="700">Increased</text>
+    <text x="1530" y="574" font-size="32" font-weight="700">Psychological</text>
+    <text x="1530" y="613" font-size="32" font-weight="700">Distress</text>
+  </g>
+
+  <!-- Research framing -->
+  <rect x="45" y="38" width="650" height="78" rx="16" fill="#243033" opacity=".78"/>
+  <text x="76" y="88" fill="#fff3e9" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="1">COAL PLANT EXPOSURE &amp; MENTAL HEALTH</text>
+  <text x="52" y="860" fill="#f4e0d0" opacity=".85" font-family="Arial, Helvetica, sans-serif" font-size="18">Illustrative conceptual graphic • Potential health consequences of long-term exposure</text>
+</svg>
